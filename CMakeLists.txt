@@ -21,6 +21,27 @@ qt_add_qml_module(PixelUI
         PixelButton.qml
         PixelPanel.qml
         PixelProgressBar.qml
+        PixelInput.qml
+        PixelTextArea.qml
+        PixelCheckbox.qml
+        PixelRadio.qml
+        PixelSwitch.qml
+        PixelSlider.qml
+        PixelSelect.qml
+        PixelDropdown.qml
+        PixelTabs.qml
+        PixelDialog.qml
+        PixelModal.qml
+        PixelTooltip.qml
+        PixelToast.qml
+        PixelNotification.qml
+        PixelBadge.qml
+        PixelTag.qml
+        PixelList.qml
+        PixelListItem.qml
+        PixelScrollBar.qml
+        PixelSpinner.qml
+        PixelLoading.qml
     RESOURCES
         assets/fonts/.gitkeep
         assets/fonts/PressStart2P-Regular.ttf
